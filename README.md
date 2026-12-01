@@ -17,7 +17,7 @@ Portal resmi, dokumentasi rilis, dan server **Auto-Update (`update.json`)** untu
 
 - **Package:** `com.mtsn1makassar.matsansacbt` (`versionCode=32`, `versionName=4.1`, Android 7–15)
 - **Ukuran APK:** `1.727.497 byte` (~1,64 MB)
-- **SHA-256 APK:** `31C1F879803D4B834B4E9EE388F06EF618B6467F385F6BBE65320E5F935F1101`
+- **SHA-256 APK:** `973FEB3D83EE4B8FAA6D0530D7CB4F33EC93B13EED1410DD3E425BACD5A64690`
 - **Audit Forensik & Keamanan:** `VAULT_ENC=12` · `OFFICIAL_SO=4` · `FOREIGN_SO=0` · `PLAINTEXT=0` · Signature APK v2+v3 · Windows Defender: 0 ancaman.
 
 ## Isi Repositori GitHub Pages
