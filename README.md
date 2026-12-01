@@ -1,29 +1,37 @@
-# Matsansa CBT `v3.8.7` (Build 30) — MTsN 1 Kota Makassar × ForsH
+# Matsansa CBT `v4.0` (Build 31) — MTsN 1 Kota Makassar × ForsH
 
-Portal resmi, dokumentasi, **Dashboard Pengawas Pro (WASM + Edge Cache)**, dan server **Auto-Update (`update.json`)** untuk **Matsansa CBT** milik **MTsN 1 Kota Makassar** (kolaborasi resmi **MTsN 1 Kota Makassar × ForsH**).
+Portal resmi, dokumentasi rilis, dan server **Auto-Update (`update.json`)** untuk aplikasi ujian digital **Matsansa CBT** milik **MTsN 1 Kota Makassar** (kolaborasi resmi **MTsN 1 Kota Makassar × ForsH**).
 
-## Fitur Utama `v3.8.7` (Build 30)
+## Fitur Utama `v4.0` (Build 31)
 
-- **Arsitektur Native & Web Hibrida:** **Kotlin + Rust + C + C++20 + WebAssembly (WASM)**
-- **13/13 Zero-Plaintext Vault AES-256-CBC + GZIP:** Seluruh aset UI, logo, font, dan audio didekripsi hanya di RAM
-- **4 Izin Bersih:** Hanya `INTERNET`, `ACCESS_NETWORK_STATE`, `CAMERA`, dan `HIDE_OVERLAY_WINDOWS` (lolos Play Protect & tanpa izin spyware)
-- **1-Tap Direct Update & Fresh-Install 4-Step Tutorial:** Ketuk banner Home atau ikon Lonceng untuk langsung update tanpa buka Setting
-- **Backend Edge Cache (`CacheService.getScriptCache()`):** Cache cerdas 60s–120s untuk `Pengaturan`, `buildPaketSoal`, kunci penilaian, serta snapshot Dashboard dengan invalidasi otomatis saat mutasi data
-- **6 Tema APK & 12 Font Offline:** *Matsansa Emerald*, *Midnight Gold*, *Sakura Crimson*, *Ocean Sunset*, *Graphite Carbon*, *Terracotta Akademik*, serta 12 font offline termasuk *Poppins*, *Montserrat*, dan *Times New Roman*
-- **Dashboard Pengawas Pro (Untuk Panitia/Guru via Apps Script / Google Sites):** Collapsible Sidebar (`◧`), **Chart Switcher** (Diagram Lingkaran & Diagram Balok), **3 Tema Dashboard** (*Editorial Pro*, *Hijau Emerald*, *Midnight Gold Pro*), Ganti & Reset Password Dinamis (salted SHA-256 zero-plaintext), Hapus Log Keamanan, **Mockup HP 3D Auto-Slide 6 Tema APK**, serta dukungan embed Google Sites (`?api=`). *(Link menuju dashboard sengaja disembunyikan dari halaman portal unduh siswa `index.html`).*
+- **Antarmuka Penuh Layar Sederhana & Grid `4×2`:** Tampilan fokus tanpa Globe, huruf dan logo lebih besar, serta 8 tombol utama di bagian bawah (6 menu utama + **Notifikasi** & **Keluar**).
+- **Pinch-to-Zoom Seluruh Layar:** Gestur cubit dua jari aktif di seluruh layar APK (`user-scalable=yes, maximum-scale=3.0`) untuk memperbesar teks soal, rumus, maupun gambar.
+- **2 Tema Resmi & 4 Font Terkurasi:** *Matsansa Emerald* & *Midnight Gold*, dengan 4 pilihan font offline (*Normal Modern*, *Minecraft Pixel*, *Poppins Modern*, *Montserrat*).
+- **Arsitektur Ramping Kotlin + Rust + C11 Vault:** Modul C++20 Turbo dan WebAssembly dilepas agar lebih ringan; tersisa **4 pustaka native resmi** (`libmatsansa_core.so`, `libmatsansa_vault.so`) dan **12/12 Zero-Plaintext Vault AES-256** (didekripsi hanya di RAM).
+- **8 Izin Resmi Android (Zero Spyware):** `INTERNET`, `ACCESS_NETWORK_STATE`, `CAMERA`, `HIDE_OVERLAY_WINDOWS`, `SYSTEM_ALERT_WINDOW`, `REQUEST_INSTALL_PACKAGES`, `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`, dan `REORDER_TASKS`.
+- **Keamanan Sesi Ujian Terukur:** Hitung mundur **Logout 1 = 3 detik**, blokir **Floating App permanen hingga Logout 2**, volume alarm **Hayo 40%**, serta **1-Tap Direct In-App Update** tanpa browser.
+- **Converter Soal Guru & Auto-Superscript Aman:** Dashboard Pengawas (via Google Apps Script) dilengkapi converter offline `.docx` / `.xlsx` / `.csv` / `.tsv` / paste ke JSON, serta konversi pangkat matematika (`2^4` → `2<sup>4</sup>`) di `Kode.gs` & APK dengan sanitasi HTML anti-XSS.
+- **Redesign `unslop`:** Portal unduh dan Dashboard Pengawas diperbarui agar tenang, bersih, dan mudah dibaca.
+
+## Verifikasi Rilis `v4.0` (Build 31)
+
+- **Package:** `com.mtsn1makassar.matsansacbt` (`versionCode=31`, `versionName=4.0`, Android 7–15)
+- **Ukuran APK:** `1.723.401 byte` (~1,64 MB)
+- **SHA-256 APK:** `E44413B2E4F3586119A9B5984214A0C0E7BB8DCD6B6F9D9AFF650554D7AAB421`
+- **Audit Forensik & Keamanan:** `VAULT_ENC=12` · `OFFICIAL_SO=4` · `FOREIGN_SO=0` · `PLAINTEXT=0` · Signature APK v2+v3 · Windows Defender: 0 ancaman.
 
 ## Isi Repositori GitHub Pages
 
-- `index.html`, `styles.css`, `app.js` — Website Portal Unduh & Fitur Resmi `v3.8.7 (Build 30)` (otomatis membaca `update.json`)
-- `dashboard.html` — Dashboard Pengawas Pro (WASM Accelerator + Collapsible Sidebar + 3-Mode Hybrid: GAS iframe / HTML Online `/exec` / HTML Mandiri SHA-256)
+- `index.html`, `styles.css`, `app.js` — Website Portal Unduh Resmi `v4.0 (Build 31)` (otomatis membaca `update.json`)
 - `logo_mtsn.png`, `logo_forsh.png` — Aset logo resmi **MTsN 1 Kota Makassar** & **ForsH**
-- `update.json` — Manifest Auto-Update HTTPS bebas BOM
-- `MatsansaCBT.apk` — File rilis APK resmi `v3.8.7 (Build 30)` bertanda tangan Triple v1+v2+v3
+- `update.json` — Manifest Auto-Update HTTPS (UTF-8 tanpa BOM)
+- `MatsansaCBT.apk` — File rilis APK resmi `v4.0 (Build 31)`
 - `.nojekyll` — Konfigurasi statis GitHub Pages
+
+> **Catatan:** Dashboard Pengawas (`dashboard.html`) & backend (`Kode.gs`) berjalan terpisah di **Google Apps Script** dan sengaja tidak dipublikasikan di repositori unduh siswa ini.
 
 ## Alamat Resmi Aktif
 
 - **Portal Unduh:** `https://forshideas.github.io/matsansa-cbt/`
-- **Dashboard Pengawas Web:** `https://forshideas.github.io/matsansa-cbt/dashboard.html`
 - **Endpoint Auto-Update APK:** `https://forshideas.github.io/matsansa-cbt/update.json`
 - **Direct Download APK:** `https://ForsHIdeas.github.io/matsansa-cbt/MatsansaCBT.apk`
