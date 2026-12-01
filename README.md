@@ -17,7 +17,7 @@ Portal resmi, dokumentasi rilis, dan server **Auto-Update (`update.json`)** untu
 
 - **Package:** `com.mtsn1makassar.matsansacbt` (`versionCode=31`, `versionName=4.0`, Android 7–15)
 - **Ukuran APK:** `1.723.401 byte` (~1,64 MB)
-- **SHA-256 APK:** `E44413B2E4F3586119A9B5984214A0C0E7BB8DCD6B6F9D9AFF650554D7AAB421`
+- **SHA-256 APK:** `9C598E5B9917BB8563B4E5055C6E6CC6898EE12928EC41A5E8B884BE443C2A44`
 - **Audit Forensik & Keamanan:** `VAULT_ENC=12` · `OFFICIAL_SO=4` · `FOREIGN_SO=0` · `PLAINTEXT=0` · Signature APK v2+v3 · Windows Defender: 0 ancaman.
 
 ## Isi Repositori GitHub Pages
@@ -32,6 +32,6 @@ Portal resmi, dokumentasi rilis, dan server **Auto-Update (`update.json`)** untu
 
 ## Alamat Resmi Aktif
 
-- **Portal Unduh:** `https://forshideas.github.io/matsansa-cbt/`
-- **Endpoint Auto-Update APK:** `https://forshideas.github.io/matsansa-cbt/update.json`
-- **Direct Download APK:** `https://ForsHIdeas.github.io/matsansa-cbt/MatsansaCBT.apk`
+- **Portal Unduh:** [https://forshideas.github.io/Matsansa-CBT/](https://forshideas.github.io/Matsansa-CBT/)
+- **Endpoint Auto-Update APK:** [https://forshideas.github.io/Matsansa-CBT/update.json](https://forshideas.github.io/Matsansa-CBT/update.json)
+- **Direct Download APK:** [https://forshideas.github.io/Matsansa-CBT/MatsansaCBT.apk](https://forshideas.github.io/Matsansa-CBT/MatsansaCBT.apk)
