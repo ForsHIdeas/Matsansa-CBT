@@ -1,0 +1,7 @@
+{
+    "versionCode":  31,
+    "versionName":  "4.0",
+    "apkUrl":  "https://ForsHIdeas.github.io/matsansa-cbt/MatsansaCBT.apk",
+    "sha256":  "E44413B2E4F3586119A9B5984214A0C0E7BB8DCD6B6F9D9AFF650554D7AAB421",
+    "changelog":  "v4.0 (Build 31): + UI Sederhana Full-APK (Grid 4x2 8 tombol bawah, huruf/logo besar, hapus Globe) + Pinch-Zoom seluruh layar APK + 2 Tema (Midnight Gold \u0026 Matsansa Emerald) + 4 Font (Normal Modern, Minecraft Pixel, Poppins, Montserrat) + Ringan (Kotlin + Rust + HTML/CSS/JS/JSON, hapus C++20/WASM, 12/12 Vault AES-256) + Logout 1 = 3 detik + Floating App blokir permanen sampai Logout 2 + Volume Hayo 40% + Converter Soal Word/Excel \u0026 Kode.gs (auto 2^4 -\u003e 2\u003csup\u003e4\u003c/sup\u003e) + Redesign Portal \u0026 Dashboard unslop + 8 Izin Resmi."
+}
