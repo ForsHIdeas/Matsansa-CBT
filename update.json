@@ -1,7 +1,7 @@
 {
-    "versionCode":  32,
-    "versionName":  "4.1",
+    "versionCode":  33,
+    "versionName":  "5.0",
     "apkUrl":  "https://forshideas.github.io/Matsansa-CBT/MatsansaCBT.apk",
-    "sha256":  "E58EA9A32272FBF0CFCA66DD9235C81E32732C0D630A970F61EFD90FA5A797F3",
-    "changelog":  "v4.1 (Build 32): + Grid Menu 3-3-2 (6 menu + Bell \u0026 Keluar beranimasi) + Hapus tombol Anti-Virus + Tombol Home kotak \u0026 Refresh diperbesar + Pinch-Zoom Anti-Hold Guard (tombol tidak ter-hold saat zoom) + Blokir Back 100% \u0026 3 Garis lewat Sematkan Layar + Splash Loading 0%-100% (Created by ForsH) + Sematkan 8 detik + Animasi Virus 1.5 detik + Volume Hayo 60% + Logo Shiny kembali \u0026 ukuran teks diperbesar di APK, Dashboard, dan Portal."
+    "sha256":  "2CE3AFE2BD569B41BF887B9232B47681A5F8AE953344F3A751F48EB8ED796863",
+    "changelog":  "v5.0 (Build 33) Big Update: + FloatingAppGuard v5.0 diperkuat (anti-overlay live + deteksi layar kedua/cast HDMI, tetap 0 false-positive untuk Developer Options \u0026 aplikasi siswa) + Tetap 8 Izin Resmi \u0026 Zero Spyware + Converter Soal Word/Excel/CSV ke JSON dengan validasi otomatis (cek opsi kurang \u0026 kunci kosong/tidak valid) + Penyegaran Portal GitHub Pages \u0026 Dashboard Pengawas."
 }

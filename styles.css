@@ -8,11 +8,11 @@
   --accent: #047857;
   --accent-strong: #064e3b;
   --accent-soft: #e6f4ee;
-  --border: rgba(17, 24, 21, 0.09);
-  --border-strong: rgba(17, 24, 21, 0.16);
-  --radius-control: 10px;
-  --radius-card: 14px;
-  --radius-panel: 18px;
+  --border: rgba(17, 24, 21, 0.10);
+  --border-strong: rgba(17, 24, 21, 0.18);
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 14px;
   --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
   --font-mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
 }
