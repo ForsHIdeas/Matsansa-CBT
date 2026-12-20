@@ -671,7 +671,7 @@ a:focus-visible, button:focus-visible {
   color: var(--ink-muted);
 }
 
-/* v4.1: Logo Shiny kembali + Perbesar Teks Global + Grid 3-3-2 Phone Preview */
+/* v5.0: Logo Shiny kembali + Perbesar Teks Global + Grid 3-3-2 Phone Preview */
 @keyframes shinyRun {
   0% { transform: translateX(-145%) skewX(-24deg); }
   45%, 100% { transform: translateX(235%) skewX(-24deg); }
