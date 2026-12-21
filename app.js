@@ -10,7 +10,7 @@
         const vl = document.getElementById('ver-label');
         if (vl) vl.textContent = 'v' + data.versionName;
         const hp = document.getElementById('hero-ver-pill');
-        if (hp) hp.textContent = 'v' + data.versionName + ' (Build ' + (data.versionCode || 32) + ')';
+        if (hp) hp.textContent = 'v' + data.versionName + ' (Build ' + (data.versionCode || 34) + ')';
       }
       if (data.versionCode) {
         const bc = document.getElementById('build-chip');
@@ -33,7 +33,7 @@
     })
     .catch(() => {
       const cl = document.getElementById('changelog-text');
-      if (cl) cl.textContent = 'Matsansa CBT v5.0 (Build 33) — Antarmuka penuh layar 3-3-2 tanpa Globe, Pinch-to-Zoom, 2 Tema, 4 Font, arsitektur ringan Kotlin + Rust + C11 Vault (12/12 AES-256, 8 Izin Resmi), Logout 1 (3 detik), blokir Floating App permanen sampai Logout 2, Alarm Hayo 60%, dan Converter Soal Word/Excel/Sheets.';
+      if (cl) cl.textContent = 'Matsansa CBT v5.2 (Build 34) — Antarmuka penuh layar 3-3-2 tanpa Globe, Pinch-to-Zoom, 2 Tema, 4 Font, arsitektur ringan Kotlin + Rust + C11 Vault (12/12 AES-256, 8 Izin Resmi), Logout 1 (3 detik), blokir Floating App permanen sampai Logout 2, Alarm Hayo 60%, dan Converter Soal Word/Excel/Sheets.';
     });
 
   window.copyUpdateManifestUrl = function () {
@@ -113,7 +113,7 @@
     </div>`,
 
     `<div class="p-card">
-      <div style="font-size:11px;font-weight:600;color:#111815;margin-bottom:6px;">Arsitektur Ringan v5.0</div>
+      <div style="font-size:11px;font-weight:600;color:#111815;margin-bottom:6px;">Arsitektur Ringan v5.2</div>
       <div style="font-size:10.5px;color:#42504a;line-height:1.5;">Kotlin + Rust + C11 Vault tanpa C++20 Turbo dan WebAssembly.</div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
         <span style="background:#e6f4ee;color:#064e3b;padding:3px 7px;border-radius:6px;font-size:10px;font-family:monospace;">12/12 AES-256</span>

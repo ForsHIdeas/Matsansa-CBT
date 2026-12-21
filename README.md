@@ -1,8 +1,8 @@
-# Matsansa CBT `v5.0` (Build 33) — MTsN 1 Kota Makassar × ForsHIdeas
+# Matsansa CBT `v5.2` (Build 34) — MTsN 1 Kota Makassar × ForsHIdeas
 
 Portal resmi, dokumentasi rilis, dan server **Auto-Update (`update.json`)** untuk aplikasi ujian digital **Matsansa CBT** milik **MTsN 1 Kota Makassar** (kolaborasi resmi **MTsN 1 Kota Makassar × ForsHIdeas**).
 
-## Fitur Utama `v5.0` (Build 33)
+## Fitur Utama `v5.2` (Build 34)
 
 - **UI Bersih Tanpa Emoji & Grid Simetris `3×2`:** 6 tombol menu utama berukuran seragam (**Ujian**, **Riwayat Ujian**, **Profil User**, **Setting**, **Notifikasi**, **Keluar**). Tombol **Panduan** dipindah ke header (gaya identik dengan **Refresh**), tombol **Home** berwarna kuning, dan animasi hold penuh aktif pada tombol **Notifikasi** (kuning/amber) & **Keluar** (merah).
 - **Font Default Montserrat & Pinch-to-Zoom:** Font default aplikasi otomatis menggunakan **Montserrat** (dengan migrasi otomatis dari versi lama), serta gestur cubit dua jari tetap aktif di seluruh layar APK (`user-scalable=yes, maximum-scale=3.0`).
@@ -14,20 +14,20 @@ Portal resmi, dokumentasi rilis, dan server **Auto-Update (`update.json`)** untu
 - **Converter Soal Guru & Auto-Superscript Aman:** Dashboard Pengawas (via Google Apps Script) dilengkapi tombol **`Convert ke JSON`** untuk file `.docx` / `.xlsx` / `.csv` / `.tsv` / paste, validasi otomatis (*Valid* / *Perlu Cek* / *Total*), serta konversi pangkat matematika (`2^4` → `2<sup>4</sup>`) dengan sanitasi HTML anti-XSS.
 - **Redesign Editorial Anti-AI-Slop:** Portal unduh dan Dashboard Pengawas diperbarui agar bersih, flat, tajam, dan mudah dibaca.
 
-## Verifikasi Rilis `v5.0` (Build 33)
+## Verifikasi Rilis `v5.2` (Build 34)
 
-- **Package:** `com.mtsn1makassar.matsansacbt` (`versionCode=33`, `versionName=5.0`, Android 7–15)
+- **Package:** `com.mtsn1makassar.matsansacbt` (`versionCode=34`, `versionName=5.2`, Android 7–15)
 - **Ukuran APK:** `1.727.497 byte` (~1,65 MB)
-- **SHA-256 APK:** `7EA7F32558D50837BEDB8454039F0107E554075B22F78314CD3D138DFF68EBB7`
-- **Audit Forensik & Keamanan:** `VAULT_ENC=12` · `OFFICIAL_SO=4` · `FOREIGN_SO=0` · `PLAINTEXT=0` · Signature APK v2+v3 · Windows Defender: 0 ancaman.
+- **SHA-256 APK:** `FDC600F2A1F0AD8D7BE0C1B4DAA2E1892D8B4553D7AB72AE424C26264D8AF277`
+- **Audit Forensik & Keamanan:** `VAULT_ENC=12` · `OFFICIAL_SO=4` · `FOREIGN_SO=0` · `PLAINTEXT=0` · Signature APK v2+v3.
 
 ## Isi Repositori GitHub Pages
 
-- `index.html`, `styles.css`, `app.js` — Website Portal Unduh Resmi `v5.0 (Build 33)` (otomatis membaca `update.json`)
+- `index.html`, `styles.css`, `app.js` — Website Portal Unduh Resmi `v5.2 (Build 34)` (otomatis membaca `update.json`)
 - `logo_mtsn.png`, `logo_forsh.png` — Aset logo resmi **MTsN 1 Kota Makassar** & **ForsHIdeas**
 - `update.json` — Manifest Auto-Update HTTPS (UTF-8 tanpa BOM)
-- `MatsansaCBT.apk` — File rilis APK resmi `v5.0 (Build 33)`
-- `README.md` — Dokumentasi rilis `v5.0 (Build 33)`
+- `MatsansaCBT.apk` — File rilis APK resmi `v5.2 (Build 34)`
+- `README.md` — Dokumentasi rilis `v5.2 (Build 34)`
 - `.nojekyll` — Konfigurasi statis GitHub Pages
 
 > **Catatan:** Dashboard Pengawas (`dashboard.html`) & backend (`Kode.gs`) berjalan terpisah di **Google Apps Script** dan sengaja tidak dipublikasikan di repositori unduh siswa ini.
@@ -37,3 +37,5 @@ Portal resmi, dokumentasi rilis, dan server **Auto-Update (`update.json`)** untu
 - **Portal Unduh:** [https://forshideas.github.io/Matsansa-CBT/](https://forshideas.github.io/Matsansa-CBT/)
 - **Endpoint Auto-Update APK:** [https://forshideas.github.io/Matsansa-CBT/update.json](https://forshideas.github.io/Matsansa-CBT/update.json)
 - **Direct Download APK:** [https://forshideas.github.io/Matsansa-CBT/MatsansaCBT.apk](https://forshideas.github.io/Matsansa-CBT/MatsansaCBT.apk)
+
+Dashboard guru dan pengiriman hasil ujian belum diverifikasi secara online untuk build ini. Tes dengan data dummy sebelum ujian resmi.

@@ -1,7 +1,7 @@
 {
-    "versionCode":  33,
-    "versionName":  "5.0",
-    "apkUrl":  "https://forshideas.github.io/Matsansa-CBT/MatsansaCBT.apk",
-    "sha256":  "7EA7F32558D50837BEDB8454039F0107E554075B22F78314CD3D138DFF68EBB7",
-    "changelog":  "v5.0 (Build 33) Big Update: + FloatingAppGuard v5.0 diperkuat (anti-overlay live + deteksi layar kedua/cast HDMI, tetap 0 false-positive untuk Developer Options \u0026 aplikasi siswa) + Tetap 8 Izin Resmi \u0026 Zero Spyware + Converter Soal Word/Excel/CSV ke JSON dengan validasi otomatis (cek opsi kurang \u0026 kunci kosong/tidak valid) + Penyegaran Portal GitHub Pages \u0026 Dashboard Pengawas."
+  "versionCode": 34,
+  "versionName": "5.2",
+  "apkUrl": "https://forshideas.github.io/Matsansa-CBT/MatsansaCBT.apk",
+  "sha256": "FDC600F2A1F0AD8D7BE0C1B4DAA2E1892D8B4553D7AB72AE424C26264D8AF277",
+  "changelog": "v5.2 (Build 34): APK Android dan portal unduhan diperbarui. Paket lolos verifikasi tanda tangan. Verifikasi dashboard dan pengiriman hasil dengan data uji sebelum ujian resmi."
 }
